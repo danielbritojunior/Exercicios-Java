@@ -21,7 +21,7 @@ public class Programa {
 
         try {
             System.out.println("Tentando sacar R$ 400.00...");
-            conta.sacar(400.0); // O saldo atual é 300.0, então vai falhar!
+            conta.sacar(400.0);
             System.out.println("Esta linha não será executada se houver erro.");
         } catch (SaldoInsuficienteException e) {
             System.out.println("[ALERTA] " + e.getMessage());

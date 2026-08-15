@@ -22,7 +22,6 @@ public class ContaBancaria {
     }
     public void sacar(double valor) throws SaldoInsuficienteException {
         if (valor > this.saldo) {
-            // Lança a exceção com uma mensagem amigável
             throw new SaldoInsuficienteException(
                     String.format("Saldo insuficiente! Tentativa de saque: R$ %.2f | Saldo disponível: R$ %.2f", valor, this.saldo)
             );
