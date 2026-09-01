@@ -1,0 +1,47 @@
+package ex44;
+
+public class Aluno {
+
+    private String nome;
+    private double nota;
+    private String cidade;
+
+    public String getNome() {
+        return nome;
+    }
+
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
+
+    public double getNota() {
+        return nota;
+    }
+
+    public void setNota(double nota) {
+        this.nota = nota;
+    }
+
+    public String getCidade() {
+        return cidade;
+    }
+
+    public void setCidade(String cidade) {
+        this.cidade = cidade;
+    }
+
+    public Aluno(){
+
+    }
+
+    public Aluno(String nome, double nota, String cidade){
+        this.nome = nome;
+        this.nota = nota;
+        this.cidade = cidade;
+    }
+
+    public String informacoes(){
+        return("Nome: " + this.nome + " - " + "Nota: " + this.nome + " - " + "Cidade: " + this.cidade);
+    }
+
+}
